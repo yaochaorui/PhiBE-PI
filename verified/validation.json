@@ -1,0 +1,45 @@
+{
+  "smooth": {
+    "status": "passed",
+    "max_abs_difference": 8.434630771603224e-11,
+    "settings": 24,
+    "trials_per_setting": 100,
+    "gaps_at_dt_002": [
+      0.0031211736255603063,
+      0.0005835509769350717,
+      0.00013176582106047097
+    ],
+    "unconverged_at_n2000_dt0001": 34
+  },
+  "features": {
+    "status": "passed",
+    "max_abs_difference": 8.85125306382406e-14,
+    "cases": 36,
+    "shared_BE_dt_001_final_error": 0.3404188186448306,
+    "additional_fixed_policy_cases": 30
+  },
+  "lqr": {
+    "status": "passed",
+    "max_abs_difference": 2.896988204881268e-16,
+    "pi_trials": 200,
+    "pi_n": 2000000,
+    "best_phibe_dt": 0.06467270065773574,
+    "beta_points": 15,
+    "dt_points": 11
+  },
+  "cartpole": {
+    "status": "passed",
+    "max_abs_difference": 0.0,
+    "seeds": 30,
+    "converged": 60,
+    "max_iterations": 4,
+    "rollouts": 13500
+  },
+  "stability": {
+    "status": "passed",
+    "max_abs_difference": 0.0,
+    "common_beta": 5.0,
+    "fits": 2100,
+    "convergence_count_differences": []
+  }
+}
